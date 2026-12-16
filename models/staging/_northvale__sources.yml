@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: northvale
+    description: Raw CSV exports from the Northvale shop.
+
+    database: workspace
+    schema: northvale_raw
+
+    tables:
+      - name: raw_customers
+        description: One row per customer account.
+
+      - name: raw_orders
+        description: One row per order.
+
+      - name: raw_order_items
+        description: One row per product line in an order.
+
+      - name: raw_payments
+        description: One row per payment attempt, including failed ones.

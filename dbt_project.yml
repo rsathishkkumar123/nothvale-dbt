@@ -1,4 +1,3 @@
-
 name: 'northvale'
 version: '1.0.0'
 profile: 'default'
@@ -16,9 +15,7 @@ models:
   northvale:
     staging:
       +materialized: view
-
     intermediate:
       +materialized: view
-
     marts:
       +materialized: table
